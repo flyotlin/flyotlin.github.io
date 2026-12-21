@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 20 — Valid Parentheses"
-date: 2025-02-14T16:24:13+08:00
+date: "2025-02-14T16:24:13+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-20--valid-parentheses"
 ---
 
 這幾天會找一些 stack、queue 的題目練習，主要圍繞在 C++ 的語法複習，以及基礎資料結構的熟悉。
+
+<!-- truncate -->
 
 https://leetcode.com/problems/valid-parentheses
 ## Solution

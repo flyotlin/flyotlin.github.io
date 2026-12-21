@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 8 & 9"
-date: 2025-02-14T16:26:28+08:00
+date: "2025-02-14T16:26:28+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-8--9"
 ---
 
 這兩題都算滿簡單的，所以放在一起講。
+
+<!-- truncate -->
 
 https://leetcode.com/problems/string-to-integer-atoi
 

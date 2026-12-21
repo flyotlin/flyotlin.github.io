@@ -1,9 +1,12 @@
 ---
 title: "Bash Script 的好習慣"
-date: 2023-07-16T21:32:03+08:00
+date: "2023-07-16T21:32:03+08:00"
+slug: "bash-script-shell-script-的好習慣"
 ---
 
 bash script 前面沒有特別設定的話，執行時遇到錯誤，通常會繼續往下執行，而不會像平常熟悉的程式語言遇到 exception 時（沒有 error handling）直接跳出結束執行。
+
+<!-- truncate -->
 
 另外，在開發、撰寫 bash script 時，也時常有需要 debug 的時候。
 

@@ -1,13 +1,16 @@
 ---
 title: "Leetcode 4 — Median of Two Sorted Arrays"
-date: 2025-02-14T16:25:17+08:00
+date: "2025-02-14T16:25:17+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-4--median-of-two-sorted-arrays"
 ---
 
 https://leetcode.com/problems/median-of-two-sorted-arrays
 ## Solution
+
+<!-- truncate -->
 
 這題給你兩個 sorted array，請你找出這兩個 array 合併後的中位數。
 ### Brute force

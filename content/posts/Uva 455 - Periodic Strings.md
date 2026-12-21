@@ -1,10 +1,11 @@
 ---
 title: Uva 455 - Periodic Strings
-date: 2020-02-06T17:01:22+08:00
+date: "2020-02-06T17:01:22+08:00"
 # tags: 
 # - OJ解題 
 # - Uva
 # categories: 解題
+slug: "uva-455---periodic-strings"
 ---
 
 題目連結: [Uva455](https://onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=396)
@@ -19,7 +20,8 @@ date: 2020-02-06T17:01:22+08:00
 一個字串最小週期的最大可能值是字串本身的長度，所以用for迴圈，假設i為可能最小週期，從i=1開始檢查到i=字串長度。
 
 由於最小週期一定要是字串長度的因數，也就是最小週期一定要能整除字串的長度。所以進到第一個for迴圈內後，用一個if檢查前面的陳述(假設的最小週期是否整除字串長度)是否為真。
-<!-- more -->
+
+<!-- truncate -->
 
 接下來是我在寫的時候想比較久的地方，用第二個for迴圈從字串的第一個字元檢查到最後一個字元，搭配if檢查該字串的最小週期是否如同我們假設的i。這個迴圈從頭檢查到尾，裡面的if檢查字元是否等於**字元Mod最小週期**。
 

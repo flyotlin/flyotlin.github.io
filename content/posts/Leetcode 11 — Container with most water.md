@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 11 — Container With Most Water"
-date: 2025-02-14T16:07:01+08:00
+date: "2025-02-14T16:07:01+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-11--container-with-most-water"
 ---
 
 最近開始刷題，先從基本的 data structure 開始複習。策略是主題式的複習，這幾天的目標是 array、linked list 之類的資料結構，因此從 leetcode array 類別中選到了這一題。
+
+<!-- truncate -->
 
 [https://leetcode.com/problems/container-with-most-water](https://leetcode.com/problems/container-with-most-water)
 

@@ -1,11 +1,14 @@
 ---
 title: "Go Hugo"
-date: 2025-02-14T17:09:16+08:00
+date: "2025-02-14T17:09:16+08:00"
 tags:
 - tech
+slug: "go-hugo"
 ---
 Go Hugo 是一個基於 Golang 產生靜態網站的 SSG (static site generation) 框架
 ## 基本概念
+
+<!-- truncate -->
 
 - site
 

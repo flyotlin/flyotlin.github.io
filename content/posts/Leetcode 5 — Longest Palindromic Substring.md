@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 5 — Longest Palindromic Substring"
-date: 2025-02-14T16:25:03+08:00
+date: "2025-02-14T16:25:03+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-5--longest-palindromic-substring"
 ---
 
 前陣子在忙些雜事，刷題就荒廢了一陣子。途中還跑去學 Rust，之後可能會把 Rust book 重要的內容也整理一下，打成一篇筆記。
+
+<!-- truncate -->
 
 https://leetcode.com/problems/longest-palindromic-substring/
 

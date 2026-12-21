@@ -1,10 +1,11 @@
 ---
 title: Uva 100 - The 3n + 1 Problem
-date: 2020-02-05T17:01:22+08:00
+date: "2020-02-05T17:01:22+08:00"
 # tags: 
 # - OJ解題 
 # - Uva
 # categories: 解題
+slug: "uva-100---the-3n-+-1-problem"
 ---
 
 ## 題目
@@ -19,7 +20,9 @@ f(n) = 3n+1 , n為奇數 – (1)
 簡而言之，題目會input兩個數字(a, b)，藉由f(n)的運算，請你輸出依照input順序輸出a b，
 
 以及在a b之間最長的cycle length的長度。
-<!-- more -->
+
+<!-- truncate -->
+
 *cycle length:
 
 假設n=22，會依序跑出 22 11 34 17 52 26 13 40 20 10 5 16 8 4 2 1，

@@ -1,8 +1,9 @@
 ---
 title: "Git Submodules"
-date: 2025-02-14T16:53:14+08:00
+date: "2025-02-14T16:53:14+08:00"
 tags:
 - tech
+slug: "git-submodules"
 ---
 
 ## git submodules

@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 6 — Zigzag Conversion"
-date: 2025-02-14T16:25:38+08:00
+date: "2025-02-14T16:25:38+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-6--zigzag-conversion"
 ---
 
 想維持解題的規律跟手感，但最近實驗室還是會有些雜事 block 住，只能寫多少算多少了。
+
+<!-- truncate -->
 
 目前還沒很進入找工作的狀態，可能是還有碩論跟雜事要忙，沒辦法全神貫注地投入。
 

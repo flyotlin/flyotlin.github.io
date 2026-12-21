@@ -1,10 +1,11 @@
 ---
 title: Uva 10157 - Expressions
-date: 2020-10-04T17:01:22+08:00
+date: "2020-10-04T17:01:22+08:00"
 # categories: 解題
 # tags: 
 #     - OJ解題 
 #     - Uva
+slug: "uva-10157---expressions"
 ---
 
 # Catalan Number
@@ -14,7 +15,8 @@ https://blog.csdn.net/u011489043/article/details/77884434
 2. 矩陣相乘，結合律
 3. 括號總數
 
-<!-- more -->
+<!-- truncate -->
+
 # 神秘的解題公式
 https://www.twblogs.net/a/5baaee952b7177781a0eb263/
 

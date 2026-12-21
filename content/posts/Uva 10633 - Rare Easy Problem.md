@@ -1,10 +1,11 @@
 ---
 title: Uva 10633 - Rare Easy Problem
-date: 2020-02-04T17:01:22+08:00
+date: "2020-02-04T17:01:22+08:00"
 # tags: 
 # - OJ解題 
 # - Uva
 # categories: 解題
+slug: "uva-10633---rare-easy-problem"
 ---
 
 題目連結: [Uva10633](https://onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1574)
@@ -19,7 +20,9 @@ N, M
 題目Input: N-M
 
 希望Output:所有可能的N
-<!-- more -->
+
+<!-- truncate -->
+
 首先從數學式著手 M = ( N - (N%10) ) / 10
 
 題目給的Input: N-M = N - ( N - (N%10) ) / 10

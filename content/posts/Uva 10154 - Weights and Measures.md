@@ -1,14 +1,17 @@
 ---
 title: Uva 10154 - Weights and Measures
-date: 2020-11-18T17:01:22+08:00
+date: "2020-11-18T17:01:22+08:00"
 # tags: 
 # - OJ解題 
 # - Uva
 # categories: 解題
+slug: "uva-10154---weights-and-measures"
 ---
 ## 解題想法
 先按照烏龜的力量由小到大排序。
-<!-- more -->
+
+<!-- truncate -->
+
 再依序檢查每隻烏龜，從塔的下方試試看，如果他的力量夠大，且重量比原本的輕就放進去。
 
 > **dp[i]: 儲存第i層烏龜塔所承受的總重量**

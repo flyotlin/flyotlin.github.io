@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 7 — Reverse Integer"
-date: 2025-02-14T16:26:11+08:00
+date: "2025-02-14T16:26:11+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-7--reverse-integer"
 ---
 
 很簡單的一個題目，唯一要注意的點是怎麼判斷 int overflow。
+
+<!-- truncate -->
 
 https://leetcode.com/problems/reverse-integer
 Solution

@@ -1,11 +1,14 @@
 ---
 title: "Leetcode 3 — Longest Substring Without Repeating Characters"
-date: 2025-02-14T16:25:27+08:00
+date: "2025-02-14T16:25:27+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-3--longest-substring-without-repeating-characters"
 ---
 [https://leetcode.com/problems/longest-substring-without-repeating-characters](https://leetcode.com/problems/longest-substring-without-repeating-characters)
+
+<!-- truncate -->
 
 ## Solution
 

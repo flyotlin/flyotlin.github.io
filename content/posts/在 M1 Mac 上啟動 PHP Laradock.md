@@ -1,9 +1,12 @@
 ---
 title: "在 M1 Mac 上啟動 PHP Laradock"
-date: 2022-05-15T17:01:22+08:00
+date: "2022-05-15T17:01:22+08:00"
 # draft: true
+slug: "在-m1-mac-上啟動-php-laradock"
 ---
 校內工讀的伺服器上部署了 3-4 個不同的網站，好在當初有使用 PHP 的容器化解決方案 - Laradock，能夠以容器化的方式使用多個服務。
+
+<!-- truncate -->
 
 這次遇到的問題是 MySQL 對 arm64 (M1 Mac) 的支援度並不好，再加上沒有將前一次 Laradock 啟動後產生的 MySQL 檔案清乾淨，導致 local 啟動時踩了不少坑。
 

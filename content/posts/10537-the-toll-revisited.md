@@ -1,14 +1,16 @@
 ---
 title: 10537 - The Toll! Revisited
-date: 2020-12-18T17:01:22+08:00
+date: "2020-12-18T17:01:22+08:00"
 tags: 
 - OJ解題 
 - Uva
 categories: 解題
+slug: "10537---the-toll-revisited"
 ---
 ## 解題想法
 這題用的演算法主要是dijkstra，求權重圖的最短路徑，但不能有負邊。
-<!-- more -->
+
+<!-- truncate -->
 
 由於題目給的是到終點時的貨物數量，要我們求起點出發要有多少貨物。
 所以在這邊我們選擇從終點反向計算到各點的single-source shortest path。最後輸出終點到起點的shortest path。

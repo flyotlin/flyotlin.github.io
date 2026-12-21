@@ -1,0 +1,22 @@
+# Conventional search crawling is welcome.
+User-agent: *
+Allow: /
+
+# AI training, AI search and agent access preferences.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Agent
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: __usage_ai-training
+Disallow: /
+
+Sitemap: https://flyotlin.github.io/sitemap.xml
+License: https://flyotlin.github.io/license.xml

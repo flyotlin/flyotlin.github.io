@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 23 — Merge K Sorted Lists"
-date: 2025-02-14T16:17:45+08:00
+date: "2025-02-14T16:17:45+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-23--merge-k-sorted-lists"
 ---
 
 接續前一天的策略，隨手從 Leetcode Linked List 題組中挑了一個 Hard 的題目。
+
+<!-- truncate -->
 
 之前做過 Merge two Sorted Lists，這題算是那一題的變形、Follow-up。
 

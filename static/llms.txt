@@ -1,0 +1,6 @@
+# Poru's blog
+
+No AI use is authorized. See the RSL 1.0 policy and copyright notice.
+
+- [RSL 1.0](https://flyotlin.github.io/license.xml)
+- [Copyright](https://flyotlin.github.io/copyright/)

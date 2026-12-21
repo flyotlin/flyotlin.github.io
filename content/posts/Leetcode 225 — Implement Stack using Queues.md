@@ -1,12 +1,15 @@
 ---
 title: "Leetcode 225 — Implement Stack Using Queues"
-date: 2025-02-14T16:24:35+08:00
+date: "2025-02-14T16:24:35+08:00"
 tags:
 - 刷題
 - Leetcode
+slug: "leetcode-225--implement-stack-using-queues"
 ---
 
 接續昨天的選題，今天挑了一個 queue 相關的題目。
+
+<!-- truncate -->
 
 https://leetcode.com/problems/implement-stack-using-queues
 ## Solution
