@@ -15,6 +15,7 @@ export default function BlogListPage({items, metadata}) {
     <Layout title="所有文章">
       <main className="site-shell standard-page">
         <h1>所有文章</h1>
+        <p>共 {posts.length} 篇文章</p>
         <PostList posts={current} />
         <nav className="post-pagination" aria-label="文章分頁">
           {metadata.previousPage && <Link to={metadata.previousPage}>← 上一頁</Link>}
