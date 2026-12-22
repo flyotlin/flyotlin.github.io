@@ -1,6 +1,6 @@
 ---
 title: Xrandr — Linux螢幕方向設定教學
-date: "2020-09-13T17:01:22+08:00"
+date: "2020-07-19T12:00:00+08:00"
 # tags: Linux
 slug: "xrandr--linux螢幕方向設定教學"
 ---

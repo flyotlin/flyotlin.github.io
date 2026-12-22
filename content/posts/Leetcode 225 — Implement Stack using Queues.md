@@ -1,6 +1,6 @@
 ---
 title: "Leetcode 225 — Implement Stack Using Queues"
-date: "2025-02-14T16:24:35+08:00"
+date: "2024-11-01T12:00:00+08:00"
 tags:
 - 刷題
 - Leetcode
@@ -15,6 +15,8 @@ https://leetcode.com/problems/implement-stack-using-queues
 ## Solution
 
 題目的要求是使用兩個 queue (q1、q2) 來模擬 stack FILO 的行為。用紙筆簡單畫了一下，有了一點想法。
+
+![以兩個佇列實作堆疊的手繪筆記](/img/leetcode-225-queue-sketch.webp)
 
 主要的想法是，在 stack pop 前，push() 就只塞到其中一個 queue 裡面。
 
