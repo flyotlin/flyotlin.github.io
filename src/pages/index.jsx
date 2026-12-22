@@ -17,7 +17,8 @@ export default function Home() {
           <ul className="profile-links" aria-label="個人連結">
             <li><a href="https://github.com/flyotlin">GitHub</a></li>
             <li><a href="https://www.linkedin.com/in/flyotlin">LinkedIn</a></li>
-            <li><a href="mailto:flyotlin@gmail.com">Email</a></li>
+            <li><a href="mailto:flyotlin@gmail.com">flyotlin@gmail.com</a></li>
+            <li><a href="/index.xml">RSS</a></li>
           </ul>
         </section>
         <section aria-labelledby="recent">
